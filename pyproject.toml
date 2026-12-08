@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nameresaudit"
+version = "1.0.0"
+description = "Find the multicast and broadcast name resolution that Responder feeds on — without answering anything: which hosts send LLMNR, NBT-NS and mDNS queries and for which names (WPAD included), which hosts run the responders, and whether Group Policy turns LLMNR and NetBIOS name resolution off."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "llmnr", "nbt-ns", "netbios", "mdns", "responder", "wpad"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/NameResAudit"
+Issues = "https://github.com/BegdeBekir/NameResAudit/issues"
+
+[project.scripts]
+nameresaudit = "nameresaudit.cli:main"
+
+[tool.setuptools]
+packages = ["nameresaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
