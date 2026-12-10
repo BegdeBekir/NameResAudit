@@ -4,6 +4,10 @@
 
 **Find the multicast and broadcast name resolution that Responder feeds on — without answering anything: which hosts send LLMNR, NBT-NS and mDNS queries and for which names (WPAD included), which hosts run the responders, and whether Group Policy turns LLMNR and NetBIOS name resolution off.**
 
+![NameResAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 LLMNR and NBT-NS poisoning is still the first credential an internal test collects. Proving the exposure does not
 need poisoning: the queries themselves are the finding. NameResAudit has three independent parts:
 
